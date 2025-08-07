@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>COMPARE NUMBERS</title>
+</head>
+<body>
+    <h2>ENTER 3 NUMBERS</h2>
+    <input type="number" id="n1">
+    <input type="number" id="n2">
+    <input type="number" id="n3">
+    <button onclick = "compareNumbers()">compare</button>
+    <p id = "output"></p>
+    <script>
+        function compareNumbers()
+        {
+            let a=parseInt(document.getElementbyId("n1").value);
+            let b=parseInt(document.getElementbyId("n2").value);
+            let c=parseInt(document.getElementbyId("n3").value);
+            if(a===b && b===c)
+            {
+                alert("Equal numbers");
+            }
+            else
+            {
+            let max=Math.max(a,b,c);
+            alert( `${max}large number`);
+            }
+        }
+    </script>
+</body>
+</html>

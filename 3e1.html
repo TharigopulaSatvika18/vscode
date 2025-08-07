@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document Object Demo</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin-top: 50px;
+        }
+        #header {
+            color: blue;
+        }
+        .btn {
+            padding: 10px 20px;
+            margin: 10px;
+            cursor: pointer;
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            border-radius: 5px;
+        }
+        .btn:hover {
+            background-color: #dce94b;
+            color: black;
+        }
+        #container {
+            margin: 20px auto;
+            width: 300px;
+            padding: 20px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+    <h1 id="header">Document Object Demo</h1>
+    <div id="container">
+        <p id="demo">This is a sample paragraph.</p>
+        <button class="btn" id="changeTextBtn">Change Text</button>
+        <button class="btn" id="addElementBtn">Add New Element</button>
+        <button class="btn" id="changeColorBtn">Change Header Color</button>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
